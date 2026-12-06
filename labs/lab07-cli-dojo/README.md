@@ -1,5 +1,5 @@
 # Lab 7 — CLI dojo
-Pair: Adiyana Akbayeva. Started: 17:14. Finished: 18:02
+Pair: Adiyana Akbayeva. Started: 17:14. Finished: 18:02. Used operating system: VMware Workstation (Windows). Used two console windows: one command prompt tab as administrator, and second as non-administrator.
 
 Date reported by the guest: 06/12/2026. Times use the guest clock: pacific standard time.
 
